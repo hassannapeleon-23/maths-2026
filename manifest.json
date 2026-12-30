@@ -1,0 +1,12 @@
+{
+ "name": "رياضة 1 — رحلة الفاينل",
+ "short_name": "Math 1",
+ "start_url": "./",
+ "scope": "./",
+ "display": "standalone",
+ "orientation": "portrait",
+ "background_color": "#0e1116",
+ "theme_color": "#0e1116",
+ "dir": "rtl",
+ "lang": "ar"
+}
